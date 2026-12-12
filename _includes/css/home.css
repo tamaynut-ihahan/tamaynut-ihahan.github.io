@@ -197,3 +197,10 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
 .sticky-cta .dl > .tz + *::before{background:var(--ink);opacity:.55}
 @media (max-width:1279px){.site-footer{padding-bottom:calc(1.6rem + 84px)}}
 @media (min-width:1280px){.sticky-cta{display:none}}
+
+/* ---- توازن بصري بين اللغتين (تجربة) ----
+   خط Adlis أضخم رسماً من النسخ العربي عند الحجم نفسه، فتبدو فقرة تيفيناغ أثقل من العربية. نرفع الفقرة العربية قليلاً في الأزواج. */
+.t-intro .lead-text:not(.tz),.t-ax p:not(.tz),.bc-bi p:not(.tz){font-size:1.08em;font-weight:500}
+/* بطاقات المشاريع: معاينة قصيرة متساوية للّغتين (الكامل في صفحة المشروع) */
+.b-proj .bc-bi p,.b-proj .bc-tz{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4;overflow:hidden}
+.b-proj .bc-tz p{display:inline}

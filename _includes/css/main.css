@@ -123,7 +123,7 @@ h3 .dl > .tz + *::before{display:none}
 .main-nav ul{display:flex;gap:.1rem}
 .main-nav a{position:relative;display:flex;flex-direction:column;align-items:center;padding:.35rem .62rem;text-decoration:none;color:var(--text);line-height:1.5;border-radius:var(--r-sm);transition:background-color .2s}
 .main-nav .tz{font-size:1rem;transition:color .2s}
-.main-nav .ar{font-family:var(--f-head);font-size:.74rem;color:var(--muted)}
+.main-nav .ar{font-family:var(--f-head);font-size:.82rem;font-weight:600;color:var(--muted)}
 .main-nav a:hover .tz,.main-nav a[aria-current="page"] .tz{color:var(--link)}
 .main-nav a::after{content:"";position:absolute;inset-inline:.62rem;bottom:-2px;height:3px;border-radius:3px;background:var(--gold);transform:scaleX(0);transition:transform .4s var(--ease-out)}
 .main-nav a:hover::after{transform:scaleX(.5)}
