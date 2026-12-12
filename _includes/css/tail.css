@@ -14,3 +14,21 @@
   @keyframes vt-out{to{opacity:0}}
   @keyframes vt-in{from{opacity:0;transform:translateY(8px)}}
 }
+
+/* طباعة / حفظ PDF: صفحة نظيفة بلا رأس ولا أزرار، النصان العربي والأمازيغي معاً، وعناوين الروابط ظاهرة */
+@media print{
+  .site-header,.skip,.menu-btn,.bar-cta,.share,.sticky-cta,.gl-nav,.pager,.bi .tabs,dialog,.lb,.join-close,.site-footer .foot-marks,.site-footer .social{display:none!important}
+  :root,body{background:#fff!important;color:#000!important}
+  body{font-size:12pt;line-height:1.7}
+  main,main *,.site-footer,.site-footer *{color:#000!important;background:none!important;-webkit-text-stroke:0!important}
+  main img,main svg{background:none!important}
+  *{box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
+  .rv{opacity:1!important;transform:none!important}
+  .bi .pane-ar,.bi .pane-tz{display:block!important}
+  .bi .pane-tz{margin-top:1.4rem;padding-top:1rem;border-top:1px solid #999}
+  main a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;word-break:break-all;color:#333}
+  img,figure,blockquote,tr{break-inside:avoid}
+  img{max-width:100%!important;height:auto!important}
+  h1,h2,h3{break-after:avoid}
+  @page{margin:16mm}
+}
