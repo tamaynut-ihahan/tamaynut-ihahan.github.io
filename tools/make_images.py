@@ -39,7 +39,9 @@ for src in sorted(IMG.glob("*")):
         continue
     if src.stem == "hero":
         save(im, IMG / "hero.webp", 1080, quality=70)
+    if src.stem == "hero-council":  # افتتاحية الرئيسية
+        save(im, IMG / "hero-council.webp", 1600, quality=72)
     for folder, width in SIZES.items():
-        if src.stem == "hero" and folder == "xs":
+        if src.stem in {"hero", "hero-council"} and folder == "xs":
             continue
         save(im, IMG / folder / f"{src.stem}.webp", width)
