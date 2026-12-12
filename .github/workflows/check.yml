@@ -1,0 +1,21 @@
+name: فحص الموقع
+# يُشغَّل على كل طلب دمج وعلى main: يبني الموقع ويفحص الروابط والصور وخلاصة feed.xml
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.2"
+          bundler-cache: true
+      - name: بناء Jekyll
+        run: bundle exec jekyll build --strict_front_matter
+      - name: فحص الروابط والصور
+        run: python3 tools/check_site.py _site

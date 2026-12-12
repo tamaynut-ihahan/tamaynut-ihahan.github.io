@@ -2,17 +2,34 @@
 layout: null
 sitemap: false
 ---
+{%- comment -%}
+  lastmod حقيقي فقط: صفحات القوائم تأخذ تاريخ أحدث عنصر فيها، والمقالات تاريخها،
+  وأي صفحة أخرى لا يظهر لها lastmod إلا إن وُضع في رأسها last_modified_at (بدل تاريخ البناء).
+{%- endcomment -%}
+{%- assign latest_act = site.activities | sort: "date" | last -%}
+{%- assign latest_news = site.news | sort: "date" | last -%}
+{%- assign latest_ag = site.data.aghmis.issues | first -%}
+{%- assign all_items = site.activities | concat: site.news | sort: "date" -%}
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- for p in site.html_pages %}{% unless p.sitemap == false or p.noindex %}
+  {%- assign lm = p.last_modified_at -%}
+  {%- if lm == nil -%}
+    {%- if p.url == "/" -%}{%- assign lm = all_items.last.date -%}
+    {%- elsif p.url == "/activities/" -%}{%- assign lm = latest_act.date -%}
+    {%- elsif p.url == "/news/" -%}{%- assign lm = latest_news.date -%}
+    {%- elsif p.url == "/newsletter/" -%}{%- assign lm = latest_ag.date -%}
+    {%- endif -%}
+  {%- endif %}
   <url>
     <loc>{{ p.url | replace: "index.html", "" | absolute_url | xml_escape }}</loc>
-    <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
+    {%- if lm %}
+    <lastmod>{{ lm | date: "%Y-%m-%d" }}</lastmod>
+    {%- endif %}
     <priority>{% if p.url == "/" %}1.0{% else %}0.8{% endif %}</priority>
   </url>
 {%- endunless %}{% endfor %}
-{%- assign items = site.activities | concat: site.news %}
-{%- for d in items %}
+{%- for d in all_items %}
   <url>
     <loc>{{ d.url | absolute_url | xml_escape }}</loc>
     <lastmod>{{ d.last_modified_at | default: d.date | date: "%Y-%m-%d" }}</lastmod>

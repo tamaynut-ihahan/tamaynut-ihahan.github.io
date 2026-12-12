@@ -35,3 +35,9 @@ bundle exec jekyll serve
 ## الأمان
 - الخطوط مستضافة داخل الموقع (`assets/fonts`)، فلا يطلب الموقع أي ملف من خارج النطاق.
 - سياسة أمان المحتوى (CSP) في `_includes/head.html` تمنع أي سكربت غير صادر عن الموقع. لذلك لا تستعمل `style="…"` ولا `<script>` داخل الصفحات: أضف الأنماط إلى `_includes/css/main.css` والسكربت إلى `assets/js/main.js`.
+
+## الفحص والخلاصة
+- **فحص آلي** (`.github/workflows/check.yml`): على كل طلب دمج يُبنى الموقع ثم يُشغَّل `tools/check_site.py` ليكشف الروابط والصور المكسورة وسلامة `feed.xml` و`sitemap.xml`. محلياً: `bundle exec jekyll build && python3 tools/check_site.py`.
+- **خلاصة Atom** على `/feed.xml` (آخر 30 نشاطاً وخبراً)، وتُولَّد وحدها من `_activities` و`_news`.
+- **`lastmod` في `sitemap.xml`**: للمقالات تاريخها، ولصفحات القوائم تاريخ أحدث عنصر. لأي صفحة أخرى أضف `last_modified_at: 2026-12-12` في رأسها عند تعديلها، وإلا لا يظهر لها `lastmod`.
+- **الطباعة**: أنماط `@media print` في `_includes/css/tail.css` (بلا رأس ولا أزرار، والنصان العربي والأمازيغي معاً).
