@@ -8,8 +8,8 @@
     <div>
       <h2 class="hj-title" id="h-join"><span class="tz" lang="zgh">{{ nav_join.tz }}</span><span class="ar">{{ nav_join.ar }}</span></h2>
       <div class="bi-pair hj-pair">
-      <p class="hj-text">الباب مفتوح أمام كل مهتم بالثقافة الأمازيغية وقضايا احاحان للانخراط في الفرع والمساهمة في أنشطته.</p>
       <p class="hj-text tz tz-p" lang="zgh">ⵜⴰⵡⵡⵓⵔⵜ ⵏ ⵡⴰⵢⵢⴰⵡ ⵜⵕⵥⵎ ⵉ ⴽⵓ ⵢⴰⵏ ⵉⵔⴰⵏ ⴰⴷ ⵢⴰⵡⵙ ⵜⴰⴷⵍⵙⴰ ⵜⴰⵎⴰⵣⵉⵖⵜ ⴷ ⵉⵃⴰⵃⴰⵏ, ⴰⴷ ⵉⴳ ⴰⴳⵎⴰⵎ ⴳ ⵡⴰⵢⵢⴰⵡ, ⵉⵎⵓ ⴳ ⵉⵎⵓⵙⵙⵓⵜⵏ ⵏⵏⵙ.</p>
+      <p class="hj-text">الباب مفتوح أمام كل مهتم بالثقافة الأمازيغية وقضايا احاحان للانخراط في الفرع والمساهمة في أنشطته.</p>
       </div>
       <div class="btn-row">
         <a class="btn btn-gold" href="{{ '/join/' | relative_url }}"><span class="dl"><span class="tz" lang="zgh">ⵎⴰⵏⵉⴽ ⴰⴷ ⵜⴳⵜ ⴰⴳⵎⴰⵎ</span><span>شروط الانخراط</span></span></a>
@@ -20,7 +20,7 @@
     </div>
     {%- if include.contact %}
     <dl class="ab-contact">
-      <div><dt><span class="dl"><span class="tz" lang="zgh">ⴰⴷⵖⴰⵔ ⵏ ⵡⴰⵢⵢⴰⵡ</span><span>مقر الفرع</span></span></dt><dd>{{ site.address_street }}، {{ site.address_city }}<br>{{ site.address_region }}<span class="tz tz-p" lang="zgh">{{ site.address_tz }}</span></dd></div>
+      <div><dt><span class="dl"><span class="tz" lang="zgh">ⴰⴷⵖⴰⵔ ⵏ ⵡⴰⵢⵢⴰⵡ</span><span>مقر الفرع</span></span></dt><dd><span class="tz tz-p" lang="zgh">{{ site.address_tz }}</span>{{ site.address_street }}، {{ site.address_city }}<br>{{ site.address_region }}</dd></div>
       <div><dt><span class="dl"><span class="tz" lang="zgh">ⴰⵎⵢⴰⵣⴰⵏ ⴰⵍⵉⴽⵟⵕⵓⵏⵉ</span><span>البريد الإلكتروني</span></span></dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
     </dl>
     {%- endif %}

@@ -87,8 +87,8 @@ count_pr_tz: "ⵎⴰⵙ ⵏⴱⴷⴷ"
 <header class="gl-hero">
   <div class="wrap gl-hero-inner">
     <h1 class="gl-title"><span class="tz" lang="zgh">{{ page.head_tz }}</span><span class="ar">{{ page.head_ar }}</span></h1>
-    <p class="gl-intro">{{ page.intro }}</p>
     <p class="gl-intro tz tz-p" lang="zgh">{{ page.intro_tz }}</p>
+    <p class="gl-intro">{{ page.intro }}</p>
     <ol class="gl-index">
       {%- for ax in page.axes %}
       {%- assign n = ax.goals.size %}
@@ -127,7 +127,7 @@ count_pr_tz: "ⵎⴰⵙ ⵏⴱⴷⴷ"
     <ol class="gl-goals gl-goals-{{ ax.goals.size }}">
       {%- for g in ax.goals %}
       {%- capture kw_html %}<b class="kw">{{ g.kw }}</b>{% endcapture %}
-      <li><span class="gg-n" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><div><p>{{ g.t | replace_first: g.kw, kw_html }}</p>{% if g.tz %}<p class="tz tz-p" lang="zgh">{{ g.tz }}</p>{% endif %}</div></li>
+      <li><span class="gg-n" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><div>{% if g.tz %}<p class="tz tz-p" lang="zgh">{{ g.tz }}</p>{% endif %}<p>{{ g.t | replace_first: g.kw, kw_html }}</p></div></li>
       {%- endfor %}
     </ol>
   </div>
@@ -153,8 +153,8 @@ count_pr_tz: "ⵎⴰⵙ ⵏⴱⴷⴷ"
     <div>
       <p class="gl-join-kicker"><span class="tz" lang="zgh">{{ join_nav.tz }}</span><span class="ar">{{ join_nav.ar }}</span></p>
       <h2 class="ab-join-h" id="gl-join-h"><span class="tz" lang="zgh">ⴳ ⴰⴳⵎⴰⵎ ⴷⵉⴳⵏⵖ</span><span class="ar">انضم إلينا</span></h2>
-      <p>الباب مفتوح أمام كل مهتم بالثقافة الأمازيغية وقضايا احاحان للانخراط في صفوف الفرع والمساهمة في أنشطته.</p>
       <p class="tz tz-p" lang="zgh">ⵜⴰⵡⵡⵓⵔⵜ ⵏ ⵡⴰⵢⵢⴰⵡ ⵜⵕⵥⵎ ⵉ ⴽⵓ ⵢⴰⵏ ⵉⵔⴰⵏ ⴰⴷ ⵢⴰⵡⵙ ⵜⴰⴷⵍⵙⴰ ⵜⴰⵎⴰⵣⵉⵖⵜ ⴷ ⵉⵃⴰⵃⴰⵏ, ⴰⴷ ⵉⴳ ⴰⴳⵎⴰⵎ ⴳ ⵡⴰⵢⵢⴰⵡ, ⵉⵎⵓ ⴳ ⵉⵎⵓⵙⵙⵓⵜⵏ ⵏⵏⵙ.</p>
+      <p>الباب مفتوح أمام كل مهتم بالثقافة الأمازيغية وقضايا احاحان للانخراط في صفوف الفرع والمساهمة في أنشطته.</p>
     </div>
     <a class="btn btn-gold" href="{{ '/join/' | relative_url }}"><span class="dl"><span class="tz" lang="zgh">ⵎⴰⵏⵉⴽ ⴰⴷ ⵜⴳⵜ ⴰⴳⵎⴰⵎ</span><span>شروط الانخراط</span></span></a>
   </div>
