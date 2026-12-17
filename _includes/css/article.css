@@ -1,10 +1,10 @@
-/* language tabs for long texts */
+/* language tabs for long texts: ⵜⴰⵎⴰⵣⵉⵖⵜ first and shown by default, the reader's choice is remembered */
 .bi .tabs{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin-bottom:1.1rem;background:var(--surface)}
 .bi .tabs button{font-family:var(--f-head);font-size:.9rem;padding:.3rem 1.05rem;border:0;border-radius:999px;background:none;color:var(--muted);cursor:pointer;line-height:1.6}
 .bi .tabs button.t-tz{font-family:var(--f-tz);font-size:1rem}
 .bi .tabs button[aria-selected="true"]{background:var(--blue);color:#fff}
 .bi[data-show="ar"] .pane-tz,.bi[data-show="tz"] .pane-ar{display:none}
-.pane-tz{font-family:var(--f-tz);direction:ltr;text-align:left;line-height:2;font-size:1.08rem}
+.pane-tz{font-family:var(--f-tz);direction:ltr;text-align:right;line-height:2;font-size:1.08rem}
 
 /* ===== صفحة نشاط أو خبر ===== */
 .art-hero{position:relative;isolation:isolate;overflow:hidden;display:grid;align-items:end;min-height:clamp(380px,64vh,620px);background:var(--ink);color:#fff}
@@ -26,7 +26,7 @@
   transition:background-color .25s,border-color .25s}
 .art-kicker:hover{background:rgba(255,255,255,.14);border-color:var(--gold)}
 .art-kicker .tz{font-size:1.05rem}
-.art-kicker .ar{display:inline-flex;align-items:center;gap:.75rem;font-family:var(--f-head);font-weight:700;font-size:1rem}
+.art-kicker .ar{display:inline-flex;align-items:center;gap:.75rem;font-family:var(--f-head);font-weight:500;font-size:1.05rem}
 .art-kicker .ar::before{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
 .art-hero h1{max-width:30ch;font-size:clamp(1.6rem,3.7vw,2.85rem);font-weight:800;line-height:1.45;text-shadow:0 2px 22px rgba(10,26,58,.55)}
 .art-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .9rem;margin:1.1rem 0 0;font-family:var(--f-head);font-size:.98rem;color:#D3DDEB}

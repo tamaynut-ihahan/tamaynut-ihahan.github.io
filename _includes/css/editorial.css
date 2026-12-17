@@ -15,7 +15,8 @@
 .bc-cover img{display:block;width:100%;height:auto;border-radius:6px;transition:transform .7s var(--ease-out)}
 .bc-bi{grid-area:bi;display:flex;flex-direction:column;gap:1.1rem}
 .bc-bi p,.bc-tz{margin:0;font-size:1.1rem;line-height:1.95}
-.bc-tz{direction:ltr;text-align:left;padding-top:1.1rem;border-top:1px solid var(--line)}
+.bc-tz{direction:ltr;text-align:right}
+.bc-tz + .bc-ar{padding-top:1.1rem;border-top:1px solid var(--line)}
 .bc-tz p + p{margin-top:.8em}
 .bc-links{grid-area:links;display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.4rem;align-self:end}
 
@@ -41,11 +42,12 @@
 .bc-lockup img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 3px rgba(255,255,255,.18)}
 .bc-lockup > span{display:flex;flex-direction:column;line-height:1.15}
 .bc-lockup b{font-family:var(--f-tz);font-weight:400;font-size:1.9rem}
-.bc-lockup small{font-size:.75rem;letter-spacing:.32em;color:#C6D1E2}
+.bc-lockup small{font-size:.75rem;letter-spacing:.32em;color:#D6E0EE}
 .bc-tifawt .bc-cover img{transform:rotate(3deg);box-shadow:0 30px 50px -18px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.12)}
 .bc-tifawt:hover .bc-cover img{transform:rotate(0) translateY(-4px)}
 .bc-tifawt .bc-ar{color:#E3ECFA}
-.bc-tifawt .bc-tz{color:#E3ECFA;border-top-color:rgba(255,255,255,.18)}
+.bc-tifawt .bc-tz{color:#E3ECFA}
+.bc-tifawt .bc-tz + .bc-ar{border-top-color:rgba(255,255,255,.18)}
 .bc-tifawt a:not(.btn){color:#fff;text-decoration-color:var(--gold)}
 .bc-tifawt .more{color:#fff}
 @media (max-width:980px){.ab-brands{grid-template-columns:1fr}}

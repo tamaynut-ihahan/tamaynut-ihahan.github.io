@@ -22,7 +22,7 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
 .t-name h1{display:grid;font-size:clamp(1.85rem,8.4vw,4.2rem);line-height:1.2;font-weight:800}
 .t-name .ar{font-family:var(--f-head)}
 .hero-name{white-space:nowrap}
-.branch{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem 1rem;margin:14px 0 0;padding-top:12px;border-top:2px solid var(--gold);font-family:var(--f-head);font-weight:700;font-size:1.05rem;line-height:1.6;color:#DCE8FA}
+.branch{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem 1rem;margin:14px 0 0;padding-top:12px;border-top:2px solid var(--gold);font-family:var(--f-head);font-weight:500;font-size:1.05rem;line-height:1.6;color:#DCE8FA}
 .branch .tz{font-size:1.05rem}
 .branch .sep{display:none}
 .t-photo{grid-column:1/-1;padding:0;aspect-ratio:16/10;background:var(--ink)}
@@ -30,6 +30,7 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
 .t-go{display:grid;align-content:end;min-height:136px;padding-top:68px;font-family:var(--f-head);font-weight:800;font-size:1.2rem;line-height:1.4}
 .go-l{display:grid}
 .go-l .tz{font-size:1.2rem}
+.go-l > :not(.tz){font-weight:500}
 .t-join{background:var(--gold);color:var(--ink)}
 .t-about{background:var(--ink);color:#fff}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .t-about{background:#1B2A45}}
@@ -58,7 +59,7 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
   .t-tifawt img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 3px rgba(255,255,255,.2)}
   .t-tifawt .cap{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
   .t-tifawt b{font-size:2.2rem;line-height:1.2}
-  .t-tifawt small{font-size:.75rem;letter-spacing:.3em;color:#C6D1E2}
+  .t-tifawt small{font-size:.75rem;letter-spacing:.3em;color:#D6E0EE}
 }
 @media (prefers-reduced-motion:no-preference){
   .hero-bento > *{animation:pop .7s var(--ease-out) both}
@@ -74,21 +75,22 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .t-slogan{background:#0E1A30}}
 :root[data-theme="dark"] .t-slogan{background:#0E1A30}
 .t-slogan .slogan{margin:0;font-size:clamp(1.45rem,4.6vw,2.6rem);line-height:1.5}
-.t-slogan .slogan:first-child{font-family:var(--f-head);font-weight:800}
+.t-slogan .slogan:not(.tz){font-family:var(--f-head);font-weight:500}
 .t-slogan .slogan:first-child::before{content:"";display:block;width:48px;height:6px;margin-bottom:1rem;border-radius:3px;background:var(--gold)}
-.t-slogan .slogan-tz{color:var(--gold-hi);text-align:left}
+.t-slogan .slogan-tz{color:var(--gold-hi);text-align:right}
 @media (min-width:1000px){.t-slogan{grid-template-columns:1fr 1fr;gap:4rem;align-items:start}}
 
 /* ---- about + three coloured axis tiles ---- */
 .t-intro{grid-column:1/-1;display:grid;gap:1rem;padding:clamp(22px,4vw,44px)}
 .t-intro .lead-text{margin:0;max-width:none;font-size:1.12rem}
-.t-intro .lead-text.tz{text-align:left;padding-top:1rem;border-top:1px dashed var(--line)}
+.t-intro .lead-text.tz{text-align:right}
+.t-intro .lead-text.tz + .lead-text{padding-top:1rem;border-top:1px dashed var(--line)}
 .intro-links{display:flex;flex-wrap:wrap;gap:.6rem;margin:.4rem 0 0}
 .t-ax{grid-column:1/-1;display:grid;gap:.5rem;align-content:start;padding:clamp(22px,3.4vw,36px)}
 .t-ax .n{font-family:var(--f-head);font-weight:500;font-size:3.4rem;line-height:1}
 .t-ax h3{display:grid;font-size:1.35rem;line-height:1.45;font-weight:800}
 .t-ax p{margin:0;font-size:1.02rem;line-height:1.8}
-.t-ax p.tz{text-align:left}
+.t-ax p.tz{text-align:right}
 .ax-1{background:var(--blue);color:#fff}
 .ax-1 .n{color:var(--gold-hi)}
 .ax-2{background:var(--gold);color:var(--ink)}
@@ -98,7 +100,7 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
   .b-about{grid-template-columns:repeat(6,minmax(0,1fr))}
   .t-intro{grid-template-columns:1fr 1fr;column-gap:3rem}
   .t-intro .th,.intro-links{grid-column:1/-1}
-  .t-intro .lead-text.tz{border-top:0;padding-top:0}
+  .t-intro .lead-text.tz + .lead-text{border-top:0;padding-top:0}
   .t-ax{grid-column:span 2;min-height:340px;align-content:end}
 }
 
@@ -140,7 +142,7 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
 .b-proj .brand-card{grid-column:1/-1;border-radius:var(--rt);box-shadow:none;grid-template-columns:minmax(0,1fr) clamp(110px,32%,170px);padding:clamp(22px,4vw,36px)}
 .b-proj .brand-card:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
 .b-proj .bc-aghmis{background:var(--sand)}
-.b-proj .bc-aghmis .bc-tz{border-top-color:rgba(10,26,58,.15)}
+.b-proj .bc-aghmis .bc-tz + .bc-ar{border-top-color:rgba(10,26,58,.15)}
 .b-proj .bc-tifawt{background:var(--blue)}
 .b-proj .bc-tifawt::before,.b-proj .bc-aghmis::before{display:none}
 .t-faces{grid-column:1/-1;display:grid;gap:.7rem;align-content:start;padding:clamp(22px,4vw,36px);background:var(--ink);color:#fff}
@@ -148,8 +150,8 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
 :root[data-theme="dark"] .t-faces{background:#0E1A30}
 .t-faces .th{color:#fff}
 .t-faces .fl{margin:0;font-size:1.1rem;line-height:1.8}
-.t-faces .faces-lead{font-family:var(--f-head);font-weight:700;color:#fff}
-.t-faces .faces-lead-tz{color:var(--gold-hi);text-align:left}
+.t-faces .faces-lead{font-family:var(--f-head);font-weight:500;color:#fff}
+.t-faces .faces-lead-tz{color:var(--gold-hi);text-align:right}
 .fan{position:relative;height:250px;margin:.8rem 0 .2rem}
 .fan img,.fan-front{position:absolute;top:22px;width:128px;border-radius:12px;box-shadow:0 18px 30px -16px rgba(0,0,0,.7)}
 .fan img{aspect-ratio:3/4;object-fit:cover;object-position:top;opacity:.75}
@@ -178,7 +180,7 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
 .hj-bento .hj-title{font-size:clamp(1.9rem,6vw,3.4rem);margin-bottom:1rem}
 .hj-bento .hj-title::after{display:none}
 .hj-bento .hj-text{color:var(--ink)}
-.hj-bento .bi-pair > .tz::before{filter:brightness(.4)}
+.hj-bento .bi-pair > :nth-child(2)::before{filter:brightness(.4)}
 .hj-bento .btn-gold{background:var(--ink);color:#fff;box-shadow:none}
 .hj-bento .btn-gold:hover{background:#1B2A45}
 .hj-bento .btn-gold .dl > .tz + *::before{background:var(--gold);opacity:1}

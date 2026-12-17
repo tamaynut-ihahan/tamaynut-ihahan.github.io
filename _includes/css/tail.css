@@ -25,7 +25,7 @@
   *{box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
   .rv{opacity:1!important;transform:none!important}
   .bi .pane-ar,.bi .pane-tz{display:block!important}
-  .bi .pane-tz{margin-top:1.4rem;padding-top:1rem;border-top:1px solid #999}
+  .bi .pane-ar{margin-top:1.4rem;padding-top:1rem;border-top:1px solid #999}
   main a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;word-break:break-all;color:#333}
   img,figure,blockquote,tr{break-inside:avoid}
   img{max-width:100%!important;height:auto!important}

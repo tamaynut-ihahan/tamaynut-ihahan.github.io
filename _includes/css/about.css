@@ -14,14 +14,14 @@
 .ab-names{display:flex;flex-wrap:wrap;gap:1rem clamp(1.5rem,4vw,3.5rem);margin:1.6rem 0 0}
 .ab-name{display:flex;flex-direction:column;gap:.15rem;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.5}
 .ab-name .tz{color:#fff}
-.ab-name .ar{font-family:var(--f-head);font-weight:700;color:#D6E4FA}
+.ab-name .ar{font-family:var(--f-head);font-weight:500;color:#fff}
 .ab-facts-wrap{width:100%}
 .ab-facts{display:grid;grid-template-columns:repeat(3,1fr);margin:0;border-top:1px solid rgba(255,255,255,.18)}
 .ab-facts > div{padding:1.3rem 0 clamp(1.6rem,4vw,2.4rem);padding-inline-end:1.5rem}
 .ab-facts > div + div{border-inline-start:1px solid rgba(255,255,255,.12);padding-inline-start:1.5rem}
 .ab-facts dt{font-family:var(--f-head);font-weight:700;font-size:.85rem;color:var(--gold-hi);margin-bottom:.2rem}
 .ab-facts dd{margin:0}
-.ab-facts b{display:block;font-family:var(--f-head);font-weight:800;font-size:clamp(1.7rem,4vw,2.8rem);line-height:1.25}
+.ab-facts b{display:block;font-family:var(--f-head);font-weight:500;font-size:clamp(1.7rem,4vw,2.8rem);line-height:1.25}
 .ab-facts dd span{display:block;font-size:.95rem;color:#C6D1E2;line-height:1.7}
 @media (max-width:700px){
   .ab-facts{grid-template-columns:1fr}
@@ -51,7 +51,7 @@
   background:linear-gradient(180deg,rgba(201,162,74,.22),rgba(201,162,74,0) 80%);-webkit-background-clip:text;background-clip:text}
 .tl-name{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .9rem;margin:0 0 .6rem;font-size:1.15rem;line-height:1.5}
 .tl-name .tz{color:var(--link)}
-.tl-name .ar{display:inline-flex;align-items:center;gap:.9rem;font-family:var(--f-head);font-weight:700;color:var(--muted)}
+.tl-name .ar{display:inline-flex;align-items:center;gap:.9rem;font-family:var(--f-head);font-weight:500;color:var(--link)}
 .tl-name .ar::before{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
 .tl-body h2{font-size:clamp(1.7rem,3.2vw,2.4rem);font-weight:800;margin-bottom:1rem}
 .tl-body p:not([class]){font-size:clamp(1.12rem,1.3vw,1.22rem);line-height:2.05;max-width:58ch}
@@ -85,8 +85,9 @@
 .ab-quote::after{content:"";position:absolute;inset:0;z-index:-1;background-size:56px 56px;opacity:.05}
 .ab-quote blockquote{margin:0;position:relative;padding-top:clamp(3rem,7vw,4.5rem)}
 .ab-quote blockquote::before{content:"»";position:absolute;top:0;right:0;font-family:var(--f-head);font-weight:800;font-size:clamp(5rem,12vw,8rem);line-height:.8;color:var(--gold)}
-.ab-quote p.tz{font-family:var(--f-tz);font-weight:400;margin-top:1.2rem}
-.ab-quote p{margin:0;max-width:24ch;font-family:var(--f-head);font-weight:800;font-size:clamp(1.8rem,4.6vw,3.6rem);line-height:1.5;text-wrap:balance}
+.ab-quote p.tz{font-family:var(--f-tz);font-weight:400}
+.ab-quote p.tz + p{margin-top:1.2rem}
+.ab-quote p{margin:0;max-width:24ch;font-family:var(--f-head);font-weight:500;font-size:clamp(1.8rem,4.6vw,3.6rem);line-height:1.5;text-wrap:balance}
 @supports (animation-timeline:view()){
   @media (prefers-reduced-motion:no-preference){
     .ab-quote p{color:transparent;background:linear-gradient(to left,#fff 50%,rgba(255,255,255,.22) 50%) 0 0/200% 100% no-repeat;-webkit-background-clip:text;background-clip:text;
@@ -100,5 +101,5 @@
 .ab-facts b.tz{font-weight:400}
 .ab-facts dd .tz{text-align:right}
 .tl-tz{font-size:clamp(1.12rem,1.3vw,1.22rem);line-height:2.05;max-width:58ch}
-.ab-join p + .tz-p{margin-top:-1rem}
+.ab-join .tz-p + p{margin-top:-1rem}
 .tl-body h2,.ab-join-h{align-items:flex-start}
