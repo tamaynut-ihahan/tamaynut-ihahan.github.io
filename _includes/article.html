@@ -54,7 +54,7 @@ include article.html kind="activity|news" list_url="/activities/" tz="ⵉⵎⵓ�
     </aside>
    </div>
     {%- if page.gallery %}
-    <div class="gallery g-{{ page.gallery.size }}">
+    <div class="gallery g-{{ page.gallery.size }}{% if page.gallery_shape %} g-{{ page.gallery_shape }}{% endif %}">
       {%- for g in page.gallery %}
       <button class="zoom" data-zoom="{{ g.src | relative_url }}" aria-label="تكبير الصورة"><img src="{% include img.html src=g.src size="sm" %}" alt="{{ g.alt | escape }}" loading="lazy" width="640" height="286"><span class="zoom-ico" aria-hidden="true"></span></button>
       {%- endfor %}
