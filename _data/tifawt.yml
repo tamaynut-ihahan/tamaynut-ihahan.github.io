@@ -1,4 +1,4 @@
-# حلقات ⵜⵉⴼⴰⵡⵜ في صفحة /tifawt/ (الأحدث أولاً في كل برنامج). الموقع لا يحمل صوتاً ولا فيديو: كل بطاقة تفتح حلقتها في يوتيوب.
+# حلقات ⵜⵉⴼⴰⵡⵜ في صفحة /tifawt/ (الأحدث أولاً، إلا دروس ⵜⵉⴼⵉⵍⵜ فمن الأول إلى الأخير). الموقع لا يحمل صوتاً ولا فيديو: كل بطاقة تفتح حلقتها في يوتيوب.
 # لإضافة حلقة: سطر جديد في برنامجها، وصورتها في assets/img/ (عرض 960) ثم tools/make_images.py.
 #   id = رمز الفيديو في يوتيوب، وtz وar العنوان، وtext_tz وtext_ar من وصف الحلقة في القناة (اختياريان).
 #   episodes = فيديو أفقي أو راديو، وreels = ريلز عمودي (صورته 480×600).
@@ -58,10 +58,10 @@
   text_tz: "ⴰⵖⴰⵡⴰⵙ ⵏ ⵓⵙⵍⵎⴷ ⵏ ⵜⵎⴰⵣⵉⵖⵜ ⴷ ⵜⵉⵔⵔⴰ ⵏⵏⵙ ⵙ ⵜⴼⵉⵏⴰⵖ"
   text_ar: "برنامج لتعليم الأمازيغية وكتابتها بتيفيناغ"
   reels:
-    - { id: "S2vay7j7ZLY", date: 2027-01-02, image: /assets/img/tf-tifilt-7.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #7: ⴰⵙⵙ ⴰ, ⴰⴷ ⵏⵙⵙⵉⵟⵟⵏ ⵙ ⵓⵏⵜⵉ" }
-    - { id: "dUHC6KRJLxI", date: 2026-11-26, image: /assets/img/tf-tifilt-6.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #6: ⴽ… ⴽⵯ. ⴳ… ⴳⵯ" }
-    - { id: "XP9wARNSzUA", date: 2026-11-19, image: /assets/img/tf-tifilt-5.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #5: ⴱⴷⵓ… ⴱⴹⵓ" }
-    - { id: "rV1_3etRU5Q", date: 2026-11-12, image: /assets/img/tf-tifilt-4.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #4: «ⵜ» ⴷⴰⵜ, «ⵜ» ⴷⴼⴼⵉⵔ" }
-    - { id: "C7WJXoasfQk", date: 2026-11-06, image: /assets/img/tf-tifilt-3.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #3: ⴰⵙⵍⵎⴷ ⵏⵖ ⴷ ⴰⵙⵍⴻⵎⴷ?" }
-    - { id: "sxZYCUPqDYw", date: 2026-10-31, image: /assets/img/tf-tifilt-2.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #2" }
     - { id: "H5hXEJlv4Ms", date: 2026-10-22, image: /assets/img/tf-tifilt-1.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #1: ⵜⵉⵔⴳⴰⵍ 27 · ⵉⵣⵏⴰⵖⵔⵉⵜⵏ 2 · ⵉⵖⵔⵉⵜⵏ 3 · ⴰⵖⵔⵉ ⴰⴼⵙⵙⴰⵙ 1" }
+    - { id: "sxZYCUPqDYw", date: 2026-10-31, image: /assets/img/tf-tifilt-2.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #2" }
+    - { id: "C7WJXoasfQk", date: 2026-11-06, image: /assets/img/tf-tifilt-3.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #3: ⴰⵙⵍⵎⴷ ⵏⵖ ⴷ ⴰⵙⵍⴻⵎⴷ?" }
+    - { id: "rV1_3etRU5Q", date: 2026-11-12, image: /assets/img/tf-tifilt-4.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #4: «ⵜ» ⴷⴰⵜ, «ⵜ» ⴷⴼⴼⵉⵔ" }
+    - { id: "XP9wARNSzUA", date: 2026-11-19, image: /assets/img/tf-tifilt-5.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #5: ⴱⴷⵓ… ⴱⴹⵓ" }
+    - { id: "dUHC6KRJLxI", date: 2026-11-26, image: /assets/img/tf-tifilt-6.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #6: ⴽ… ⴽⵯ. ⴳ… ⴳⵯ" }
+    - { id: "S2vay7j7ZLY", date: 2027-01-02, image: /assets/img/tf-tifilt-7.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #7: ⴰⵙⵙ ⴰ, ⴰⴷ ⵏⵙⵙⵉⵟⵟⵏ ⵙ ⵓⵏⵜⵉ" }
