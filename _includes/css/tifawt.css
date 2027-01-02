@@ -16,5 +16,16 @@
 .tf-b h3{display:grid;justify-items:start;font-size:1.35rem}
 .tf-t{display:block;line-height:1.85}
 .tf-t.tz{text-align:right}
+/* الريلزات: بطاقات عمودية صغيرة */
+.tf-list + .tf-reels{margin-top:1.8rem}
+.tf-reels{grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+.tf-reels .tf-img img{aspect-ratio:4/5}
+.tf-reels .tf-b{padding:.9rem 1rem 1.2rem}
+.tf-reels .tf-b h3{font-size:1.1rem}
+.tf-reels h3 .tz{text-align:right}
+.tf-reels .tf-date{gap:.6rem;font-size:.82rem}
+.tf-reels .tf-play{width:32px;height:32px}
+.tf-reels .tf-play::after{border-width:6px 0 6px 10px}
+@media (min-width:760px){.tf-reels{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}}
 .tf-more{padding-block:2.4rem 3.5rem}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
