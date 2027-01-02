@@ -58,6 +58,7 @@
   text_tz: "ⴰⵖⴰⵡⴰⵙ ⵏ ⵓⵙⵍⵎⴷ ⵏ ⵜⵎⴰⵣⵉⵖⵜ ⴷ ⵜⵉⵔⵔⴰ ⵏⵏⵙ ⵙ ⵜⴼⵉⵏⴰⵖ"
   text_ar: "برنامج لتعليم الأمازيغية وكتابتها بتيفيناغ"
   reels:
+    - { id: "S2vay7j7ZLY", date: 2027-01-02, image: /assets/img/tf-tifilt-7.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #7: ⴰⵙⵙ ⴰ, ⴰⴷ ⵏⵙⵙⵉⵟⵟⵏ ⵙ ⵓⵏⵜⵉ" }
     - { id: "dUHC6KRJLxI", date: 2026-11-26, image: /assets/img/tf-tifilt-6.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #6: ⴽ… ⴽⵯ. ⴳ… ⴳⵯ" }
     - { id: "XP9wARNSzUA", date: 2026-11-19, image: /assets/img/tf-tifilt-5.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #5: ⴱⴷⵓ… ⴱⴹⵓ" }
     - { id: "rV1_3etRU5Q", date: 2026-11-12, image: /assets/img/tf-tifilt-4.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #4: «ⵜ» ⴷⴰⵜ, «ⵜ» ⴷⴼⴼⵉⵔ" }
