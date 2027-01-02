@@ -148,7 +148,7 @@ h3 .dl > .tz + *::before{display:none}
   .main-nav li{opacity:0;transform:translateY(-6px);transition:opacity .35s var(--ease-out),transform .45s var(--ease-out)}
   .main-nav.open li{opacity:1;transform:none}
   .main-nav.open li:nth-child(2){transition-delay:.03s}.main-nav.open li:nth-child(3){transition-delay:.06s}.main-nav.open li:nth-child(4){transition-delay:.09s}
-  .main-nav.open li:nth-child(5){transition-delay:.12s}.main-nav.open li:nth-child(6){transition-delay:.15s}.main-nav.open li:nth-child(7){transition-delay:.18s}.main-nav.open li:nth-child(8){transition-delay:.21s}
+  .main-nav.open li:nth-child(5){transition-delay:.12s}.main-nav.open li:nth-child(6){transition-delay:.15s}.main-nav.open li:nth-child(7){transition-delay:.18s}.main-nav.open li:nth-child(8){transition-delay:.21s}.main-nav.open li:nth-child(9){transition-delay:.24s}
   .main-nav a{flex-direction:row;justify-content:space-between;align-items:baseline;padding:.95rem clamp(1rem,4vw,1.6rem);border-top:1px solid var(--line);border-radius:0}
   .main-nav li:first-child a{border-top:0}
   .main-nav a:hover{background:var(--bg)}

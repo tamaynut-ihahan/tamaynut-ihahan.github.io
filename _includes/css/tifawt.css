@@ -1,0 +1,20 @@
+/* ===== ⵜⵉⴼⴰⵡⵜ: برامج وحلقات تفتح في يوتيوب ===== */
+.tf-prog{padding-block:clamp(1.6rem,4vw,3rem)}
+.tf-intro{margin-bottom:2rem;font-size:1.15rem}
+.tf-list{display:grid;gap:1.4rem}
+@media (min-width:760px){.tf-list{grid-template-columns:1fr 1fr;gap:1.8rem}}
+.tf-card{display:flex;flex-direction:column;height:100%;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--text);text-decoration:none;box-shadow:var(--sh-1);transition:transform .45s var(--ease-out),box-shadow .45s var(--ease-out)}
+.tf-card:hover{transform:translateY(-4px);box-shadow:var(--sh-2)}
+.tf-img{position:relative;display:block;background:var(--ink)}
+.tf-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.tf-play{position:relative;flex:none;width:42px;height:42px;border-radius:50%;background:var(--gold);transition:transform .35s var(--ease-out),background-color .25s}
+.tf-play::after{content:"";position:absolute;top:50%;left:54%;transform:translate(-50%,-50%);border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent var(--ink)}
+.tf-card:hover .tf-play{transform:scale(1.08);background:var(--gold-hi)}
+.tf-b{display:grid;gap:.6rem;align-content:start;padding:1.2rem 1.4rem 1.5rem}
+.tf-date{display:flex;align-items:center;gap:.9rem;color:var(--muted);font-family:var(--f-head);font-size:.9rem}
+.tf-date bdi{color:var(--text);font-weight:700}
+.tf-b h3{display:grid;justify-items:start;font-size:1.35rem}
+.tf-t{display:block;line-height:1.85}
+.tf-t.tz{text-align:right}
+.tf-more{padding-block:2.4rem 3.5rem}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
