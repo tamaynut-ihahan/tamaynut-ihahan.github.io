@@ -9,6 +9,11 @@ og_image: /assets/og/tifawt.jpg
 description: "راديو تاماينوت وبرامج ⴰⴽⴰⵍ ⵏⵏⵖ وⴰⵏⵣⵉ ⴷ ⵓⵏⴰⵎⴽ وⵜⵉⴼⵉⵍⵜ من ⵜⵉⴼⴰⵡⵜ، مشروع الإنتاج السمعي البصري لفرع منظمة تاماينوت بتمنار احاحان."
 ---
 {%- comment -%} البرامج والحلقات من _data/tifawt.yml. لا مشغّل داخل الصفحة: البطاقة تفتح الحلقة في يوتيوب. {%- endcomment -%}
+<nav class="tf-nav" aria-label="البرامج"><div class="wrap"><ul>
+  {%- for prog in site.data.tifawt %}
+  <li><a href="#{{ prog.id }}"><span class="dl"><span class="tz" lang="zgh">{{ prog.tz }}</span>{% if prog.ar %}<span>{{ prog.ar }}</span>{% endif %}</span></a></li>
+  {%- endfor %}
+</ul></div></nav>
 {%- for prog in site.data.tifawt %}
 <section class="band tf-prog" id="{{ prog.id }}" aria-labelledby="tf-{{ prog.id }}"><div class="wrap">
   <h2 class="bh" id="tf-{{ prog.id }}"><span class="tz" lang="zgh">{{ prog.tz }}</span>{% if prog.ar %}<span class="ar">{{ prog.ar }}</span>{% endif %}</h2>
