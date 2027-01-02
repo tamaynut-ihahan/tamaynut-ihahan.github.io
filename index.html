@@ -45,7 +45,7 @@ css: [editorial, join, home]
     <span class="cap"><span class="tz t" lang="zgh">{{ ag.title_tz }}</span></span>
   </a>
   {%- endif %}
-  <a class="tile t-tifawt" href="{{ site.youtube }}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+  <a class="tile t-tifawt" href="{{ '/tifawt/' | relative_url }}" tabindex="-1" aria-hidden="true">
     <img src="{{ '/assets/img/tifawt.webp' | relative_url }}" alt="" width="84" height="84" loading="lazy">
     <span class="cap"><b class="tz" lang="zgh">ⵜⵉⴼⴰⵡⵜ</b><small>TIFAWT</small></span>
   </a>
@@ -97,6 +97,19 @@ css: [editorial, join, home]
     <span class="card-b"><span class="chip">{% include date.html date=a.date weekday=true %}</span><h3>{{ a.title | escape }}</h3>{% if forloop.first and a.description %}<span class="card-desc">{{ a.description | strip_html | escape }}</span>{% endif %}</span>
   </a>
   {%- endfor %}
+</section>
+
+{%- assign radio = site.data.tifawt | where: "id", "radio" | first -%}
+{%- assign ep = radio.episodes | first %}
+<section class="bento" aria-labelledby="h-radio">
+  <a class="tile t-radio" href="{{ '/tifawt/' | relative_url }}#radio">
+    <span class="card-img"><img src="{% include img.html src=ep.image size="sm" %}" alt="" loading="lazy" width="640" height="360"></span>
+    <span class="radio-b">
+      <h2 class="th" id="h-radio"><span class="tz" lang="zgh">{{ radio.tz }}</span><span class="ar">{{ radio.ar }}</span></h2>
+      <span class="tz radio-t" lang="zgh">{{ radio.text_tz }}</span>
+      <span class="radio-t">{{ radio.text_ar }}</span>
+    </span>
+  </a>
 </section>
 
 <section class="bento b-proj" aria-labelledby="h-proj">

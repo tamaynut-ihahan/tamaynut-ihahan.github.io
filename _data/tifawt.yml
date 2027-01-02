@@ -1,0 +1,66 @@
+# حلقات ⵜⵉⴼⴰⵡⵜ في صفحة /tifawt/ (الأحدث أولاً في كل برنامج). الموقع لا يحمل صوتاً ولا فيديو: كل بطاقة تفتح حلقتها في يوتيوب.
+# لإضافة حلقة: سطر جديد في برنامجها، وصورتها في assets/img/ (عرض 960) ثم tools/make_images.py.
+#   id = رمز الفيديو في يوتيوب، وtz وar العنوان، وtext_tz وtext_ar من وصف الحلقة في القناة (اختياريان).
+#   episodes = فيديو أفقي أو راديو، وreels = ريلز عمودي (صورته 480×600).
+# كل النصوص منقولة من القناة كما نشرها أصحابها: لا يُكتب هنا نص بتيفيناغ لم يرد فيها.
+- id: radio
+  tz: "ⵔⴰⴷⵢⵓ ⵜⴰⵎⴰⵢⵏⵓⵜ"
+  ar: "راديو تاماينوت"
+  text_tz: "ⵔⴰⴷⵢⵓ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵉⴳⴰ ⴰⵙⵏⴼⴰⵔ ⴰⵎⴰⵢⵏⵓ ⴳ ⵓⵙⵓⵔⵙ ⵏ ⵜⵉⴼⴰⵡⵜ, ⴰⵙⴰⵔⵓ ⵏ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵉⵃⴰⵃⴰⵏ."
+  text_ar: "راديو تاماينوت مشروع جديد في إطار ⵜⵉⴼⴰⵡⵜ، قناة تاماينوت إحاحان."
+  episodes:
+    - id: te__-FfAuDU
+      tz: "ⵜⴰⵙⴽⵍⴰ"
+      date: 2027-01-02
+      length: "4:05"
+      image: /assets/img/tf-taskla.jpg
+      text_tz: "ⴰⵖⴰⵡⴰⵙ ⴰⵎⴰⵢⵏⵓ ⴳ ⵔⴰⴷⵢⵓ ⵜⴰⵎⴰⵢⵏⵓⵜ"
+      text_ar: "برنامج إذاعي جديد عن الأدب الأمازيغي على راديو تاماينوت."
+    - id: lUmAFAHrVvk
+      ar: "كلام إحاحان (بث تجريبي)"
+      date: 2027-01-01
+      length: "3:47"
+      image: /assets/img/tf-radio.jpg
+      text_tz: "ⵙⵙⴼⵍⴷⴰⵜ ⵉ ⵡⴰⵡⴰⵍ ⵏ ⵉⵃⴰⵃⴰⵏ: ⴰⵏⵣⵉ ⴷ ⵓⵏⴰⵎⴽ ⵏⵏⵙ, ⴰⵣⵎⵣ ⵏ ⴽⵓⴽⵔⴰ, ⵉⴼⵔⵉ ⵏ ⵜⵇⵇⴰⵏⴷⵓⵜ, ⴷ ⵓⵎⵓⴷⴷⵓ ⴳ ⵉⵃⴰⵃⴰⵏ ⴳ ⵓⵙⴳⴳⵯⴰⵙ ⵏ 1884."
+      text_ar: "استمعوا إلى كلام إحاحان بالأمازيغية: مثل ومعناه، وزمن كوكرا، ومغارة تاقندوت، ورحلة في إحاحان سنة 1884."
+- id: akal
+  tz: "ⴰⴽⴰⵍ ⵏⵏⵖ"
+  episodes:
+    - id: zeOkymD7lP8
+      tz: "ⴰⵣⵎⵣ ⵏ ⴽⵓⴽⵔⴰ"
+      ar: "زمن كوكرا: حكايات من إحاحان"
+      date: 2026-12-30
+      length: "2:04"
+      image: /assets/img/tf-kukra.jpg
+    - id: x-XpYiYBg28
+      tz: "ⴰⵎⵓⴷⴷⵓ ⴳ ⵡⴰⴽⴰⵍ ⵏ ⵉⵃⴰⵃⴰⵏ"
+      ar: "رحلة في أرض إحاحان سنة 1884"
+      date: 2026-12-25
+      length: "3:04"
+      image: /assets/img/tf-amuddu-1884.jpg
+  reels:
+    - { id: "ffdot4GWxTI", date: 2026-12-22, image: /assets/img/tf-akal-taqqandut.jpg, tz: "ⵉⵎⵉ ⵏ ⵜⵇⵇⴰⵏⴷⵓⵜ", ar: "مغارة لالة تاقندوت بإحاحان" }
+    - { id: "M8Be_Rgxin0", date: 2026-12-18, image: /assets/img/tf-akal-isk-n-zuya.jpg, tz: "ⵉⵙⴽ ⵏ ⵣⵓⵢⴰ", ar: "اسك ن زويا" }
+    - { id: "xE7EEBeDlXA", date: 2026-12-16, image: /assets/img/tf-akal-asif-n-ughanim.jpg, tz: "ⴷⴰⵜ ⵏ 7000 ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ ⴳ ⵡⴰⵙⵉⴼ ⵏ ⵓⵖⴰⵏⵉⵎ", ar: "قبل 7000 سنة… كان هنا أجدادنا" }
+- id: anzi
+  tz: "ⴰⵏⵣⵉ ⴷ ⵓⵏⴰⵎⴽ"
+  text_tz: "ⴰⵏⵣⵉ ⴰⵎⴰⵣⵉⵖ ⴷ ⵓⵙⵙⴼⵔⵓ ⵏⵏⵙ"
+  text_ar: "مثَل أمازيغي وشرحه"
+  reels:
+    - { id: "8ADPR_kK8tk", date: 2026-11-28, image: /assets/img/tf-anzi-6.jpg, tz: "ⵜⵓⴼ ⵜⵓⵎⵎⴰⵥⵜ ⵏ ⵜⵉⵣⵣⵡⴰ ⴰⵛⵡⴰⵔⵉ ⵏ ⵉⵣⴰⵏ" }
+    - { id: "ipFZak9lhHQ", date: 2026-11-17, image: /assets/img/tf-anzi-5.jpg, tz: "ⴰⵢⵏⵏⴰ ⴷ ⵉⵙⵎⵓⵏ ⵓⵎⴰⴷⵉⵔ, ⴰⵡⵉⵏ ⵜ ⵡⴰⵎⴰⵏ." }
+    - { id: "uCJxOJU0XAY", date: 2026-11-09, image: /assets/img/tf-anzi-4.jpg, tz: "ⴰⵏⵣⵉ ⴷ ⵓⵏⴰⵎⴽ" }
+    - { id: "vyN5f6NCrmM", date: 2026-11-02, image: /assets/img/tf-anzi-3.jpg, tz: "ⵡⴰⵏⵏⴰ ⵜⵜ ⴰⴽⴽⵯ ⵉⵔⴰⵏ ⴰⵔ ⵜⵜ ⴰⴽⴽⵯ ⵉⴼⴼⴰⵍ." }
+    - { id: "rG0umuwGmmw", date: 2026-10-27, image: /assets/img/tf-anzi-2.jpg, tz: "ⵢⵓⴼ ⴳⴰⵔ ⵉⵎⵏⵙⵉ ⴳⴰⵔ ⴰⵡⴰⵍ." }
+    - { id: "vXbDUsU3bS4", date: 2026-10-12, image: /assets/img/tf-anzi-1.jpg, tz: "ⵢⴰⵏ ⵉⵏⵏⴰⵏ ⵜⵚⵎⵎⵉⴹ ⵜⴳⵯⵍⵍⴰ, ⵉⴳ ⵏⵏ ⴳⵉⵙ ⴰⴼⵓⵙ." }
+- id: tifilt
+  tz: "ⵜⵉⴼⵉⵍⵜ"
+  text_tz: "ⴰⵖⴰⵡⴰⵙ ⵏ ⵓⵙⵍⵎⴷ ⵏ ⵜⵎⴰⵣⵉⵖⵜ ⴷ ⵜⵉⵔⵔⴰ ⵏⵏⵙ ⵙ ⵜⴼⵉⵏⴰⵖ"
+  text_ar: "برنامج لتعليم الأمازيغية وكتابتها بتيفيناغ"
+  reels:
+    - { id: "dUHC6KRJLxI", date: 2026-11-26, image: /assets/img/tf-tifilt-6.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #6: ⴽ… ⴽⵯ. ⴳ… ⴳⵯ" }
+    - { id: "XP9wARNSzUA", date: 2026-11-19, image: /assets/img/tf-tifilt-5.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #5: ⴱⴷⵓ… ⴱⴹⵓ" }
+    - { id: "rV1_3etRU5Q", date: 2026-11-12, image: /assets/img/tf-tifilt-4.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #4: «ⵜ» ⴷⴰⵜ, «ⵜ» ⴷⴼⴼⵉⵔ" }
+    - { id: "C7WJXoasfQk", date: 2026-11-06, image: /assets/img/tf-tifilt-3.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #3: ⴰⵙⵍⵎⴷ ⵏⵖ ⴷ ⴰⵙⵍⴻⵎⴷ?" }
+    - { id: "sxZYCUPqDYw", date: 2026-10-31, image: /assets/img/tf-tifilt-2.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #2" }
+    - { id: "H5hXEJlv4Ms", date: 2026-10-22, image: /assets/img/tf-tifilt-1.jpg, tz: "ⵜⵉⴼⵉⵍⵜ #1: ⵜⵉⵔⴳⴰⵍ 27 · ⵉⵣⵏⴰⵖⵔⵉⵜⵏ 2 · ⵉⵖⵔⵉⵜⵏ 3 · ⴰⵖⵔⵉ ⴰⴼⵙⵙⴰⵙ 1" }

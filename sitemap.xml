@@ -18,6 +18,7 @@ sitemap: false
     {%- if p.url == "/" -%}{%- assign lm = all_items.last.date -%}
     {%- elsif p.url == "/activities/" -%}{%- assign lm = latest_act.date -%}
     {%- elsif p.url == "/news/" -%}{%- assign lm = latest_news.date -%}
+    {%- elsif p.url == "/tifawt/" -%}{%- assign lm = site.data.tifawt.first.episodes.first.date -%}
     {%- elsif p.url == "/newsletter/" -%}{%- assign lm = latest_ag.date -%}
     {%- endif -%}
   {%- endif %}

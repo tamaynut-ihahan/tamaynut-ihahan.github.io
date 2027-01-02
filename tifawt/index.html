@@ -1,0 +1,55 @@
+---
+layout: page
+title: "ⵜⵉⴼⴰⵡⵜ: راديو تاماينوت وحلقات الفيديو"
+nav: tifawt
+head_tz: "ⵜⵉⴼⴰⵡⵜ"
+head_ar: صوت وصورة
+css: [tifawt]
+og_image: /assets/og/tifawt.jpg
+description: "راديو تاماينوت وبرامج ⴰⴽⴰⵍ ⵏⵏⵖ وⴰⵏⵣⵉ ⴷ ⵓⵏⴰⵎⴽ وⵜⵉⴼⵉⵍⵜ من ⵜⵉⴼⴰⵡⵜ، مشروع الإنتاج السمعي البصري لفرع منظمة تاماينوت بتمنار احاحان."
+---
+{%- comment -%} البرامج والحلقات من _data/tifawt.yml. لا مشغّل داخل الصفحة: البطاقة تفتح الحلقة في يوتيوب. {%- endcomment -%}
+{%- for prog in site.data.tifawt %}
+<section class="band tf-prog" id="{{ prog.id }}" aria-labelledby="tf-{{ prog.id }}"><div class="wrap">
+  <h2 class="bh" id="tf-{{ prog.id }}"><span class="tz" lang="zgh">{{ prog.tz }}</span>{% if prog.ar %}<span class="ar">{{ prog.ar }}</span>{% endif %}</h2>
+  {%- if prog.text_ar %}
+  <div class="bi-pair cols tf-intro">
+    <p class="tz" lang="zgh">{{ prog.text_tz }}</p>
+    <p>{{ prog.text_ar }}</p>
+  </div>
+  {%- endif %}
+  {%- if prog.episodes %}
+  <ul class="tf-list">
+    {%- for e in prog.episodes %}
+    <li><a class="tf-card" href="https://www.youtube.com/watch?v={{ e.id }}" target="_blank" rel="noopener noreferrer">
+      <span class="tf-img"><img src="{% include img.html src=e.image size="sm" %}" alt="" width="640" height="360"{% if forloop.parentloop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}></span>
+      <span class="tf-b">
+        <span class="tf-date"><span class="tf-play" aria-hidden="true"></span><bdi dir="ltr">{{ e.length }}</bdi><span>{% include date.html date=e.date %}</span></span>
+        <h3>{% if e.tz %}<span class="tz" lang="zgh">{{ e.tz }}</span>{% endif %}{% if e.ar %}<span>{{ e.ar }}</span>{% endif %}</h3>
+        {%- if e.text_tz %}<span class="tf-t tz" lang="zgh">{{ e.text_tz }}</span>{% endif %}
+        {%- if e.text_ar %}<span class="tf-t">{{ e.text_ar }}</span>{% endif %}
+        <span class="vh">يفتح في يوتيوب، في نافذة جديدة</span>
+      </span>
+    </a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- if prog.reels %}
+  <ul class="tf-list tf-reels">
+    {%- for e in prog.reels %}
+    <li><a class="tf-card" href="https://www.youtube.com/shorts/{{ e.id }}" target="_blank" rel="noopener noreferrer">
+      <span class="tf-img"><img src="{% include img.html src=e.image size="sm" %}" alt="" width="480" height="600" loading="lazy"></span>
+      <span class="tf-b">
+        <span class="tf-date"><span class="tf-play" aria-hidden="true"></span><span>{% include date.html date=e.date %}</span></span>
+        <h3><span class="tz" lang="zgh">{{ e.tz }}</span>{% if e.ar %}<span>{{ e.ar }}</span>{% endif %}</h3>
+        <span class="vh">يفتح في يوتيوب، في نافذة جديدة</span>
+      </span>
+    </a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</div></section>
+{%- endfor %}
+<section class="band tf-more"><div class="wrap">
+  <a class="btn btn-gold" href="{{ site.youtube }}" target="_blank" rel="noopener noreferrer"><span class="dl"><span class="tz" lang="zgh">ⴰⵙⴰⵔⵓ ⵏ ⵜⵉⴼⴰⵡⵜ ⴳ ⵓⵢⵓⵜⵓⴱ</span><span>قناة ⵜⵉⴼⴰⵡⵜ على يوتيوب</span></span></a>
+</div></section>

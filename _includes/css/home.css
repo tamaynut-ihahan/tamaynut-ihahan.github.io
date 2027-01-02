@@ -137,6 +137,15 @@ a.tile:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
   .t-news:first-of-type .card-desc{display:-webkit-box}
 }
 
+/* ---- radio: one wide tile to /tifawt/#radio ---- */
+.t-radio{grid-column:1/-1;display:grid;padding:0;background:var(--blue);color:#fff}
+.t-radio .card-img img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover}
+.radio-b{display:grid;gap:.9rem;align-content:center;padding:clamp(22px,4vw,48px)}
+.t-radio .th{color:#fff}
+.radio-t{font-size:1.1rem;line-height:1.85}
+.radio-t.tz{text-align:right}
+@media (min-width:1000px){.t-radio{grid-template-columns:1fr 1fr}}
+
 /* ---- projects: the two brand cards (projects.html) and «وجوه» as tiles ---- */
 .b-proj .ab-brands{display:contents}
 .b-proj .brand-card{grid-column:1/-1;border-radius:var(--rt);box-shadow:none;grid-template-columns:minmax(0,1fr) clamp(110px,32%,170px);padding:clamp(22px,4vw,36px)}
